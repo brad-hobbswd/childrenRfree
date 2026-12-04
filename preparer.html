@@ -17,6 +17,9 @@ footer{text-align:center;padding:28px 20px;border-top:1px solid var(--line);back
 @media(max-width:760px){.nav-wrap{padding:12px 0;align-items:flex-start;flex-direction:column;gap:10px}.nav-links{justify-content:flex-start;gap:10px 16px}.hero{padding:48px 16px}.intro{grid-template-columns:1fr;text-align:center}.portrait{width:min(75%,260px)}}
 @media(max-width:600px){#back-to-top{right:15px;bottom:15px;width:44px;height:44px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#back-to-top{transition:none}}
+
+/* Unified site footer */
+.site-footer{padding:38px 20px 24px;border-top:1px solid var(--line,rgba(213,173,98,.34));background:linear-gradient(180deg,#1d1814,#100d0b);color:var(--muted,#c4b7a5);text-align:center;font-size:.86rem}.footer-inner{width:min(100%,1000px);margin:0 auto}.footer-brand{display:inline-block;color:var(--light,#f0d79e);font:700 1.2rem/1.3 Georgia,serif;letter-spacing:.12em;text-decoration:none}.footer-subtitle{margin:8px 0 2px;color:var(--cream,#f3eadb)}.footer-preparer{margin:0 0 20px}.footer-preparer a,.site-footer a{color:var(--light,#f0d79e);text-decoration:none}.site-footer a:hover,.site-footer a:focus{text-decoration:underline;color:#fff}.footer-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;padding:18px 0;border-top:1px solid var(--line,rgba(213,173,98,.34));border-bottom:1px solid var(--line,rgba(213,173,98,.34))}.footer-nav a{font-size:.84rem}.footer-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px 24px;flex-wrap:wrap;padding-top:16px;font-size:.78rem}.footer-bottom .site-credit{margin:0;padding:0;border:0;font-size:inherit;color:var(--muted,#c4b7a5)}@media(max-width:620px){.footer-bottom{flex-direction:column;gap:8px}.footer-nav{gap:12px 16px}}
 </style>
 </head>
 <body>
@@ -54,7 +57,25 @@ footer{text-align:center;padding:28px 20px;border-top:1px solid var(--line);back
 <a class="contact-link" href="contact.html">Contact the Study Team</a>
 </section>
 </main>
-<footer><strong>THE CHILDREN ARE FREE</strong><div>An Apostolic Oneness Bible Study Series</div><div>Study prepared by Bradley Hobbs</div><div class="site-credit">Website designed and developed by <a href="https://brad-hobswd.github.io/brad-hobswd/" target="_blank" rel="noopener noreferrer">Brad Hobbs Web Design</a></div></footer>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <a class="footer-brand" href="index.html">THE CHILDREN ARE FREE</a>
+    <p class="footer-subtitle">An Apostolic Oneness Bible Study Series</p>
+    <p class="footer-preparer">Prepared by <a href="preparer.html">Bradley Hobbs</a></p>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="index.html#lessons">Studies</a>
+      <a href="teacher-answer-key.html">Teacher Key</a>
+      <a href="about.html">About the Study</a>
+      <a href="preparer.html">About the Preparer</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="footer-bottom">
+      <span>© 2026 The Children Are Free. All rights reserved.</span>
+      <span class="site-credit">Website designed and developed by <a href="https://brad-hobswd.github.io/brad-hobswd/" target="_blank" rel="noopener noreferrer">Brad Hobbs Web Design</a></span>
+    </div>
+  </div>
+</footer>
 <button id="back-to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
 <script>(function(){const b=document.getElementById("back-to-top");if(!b)return;const u=()=>b.classList.toggle("is-visible",window.scrollY>240);window.addEventListener("scroll",u,{passive:true});b.addEventListener("click",()=>window.scrollTo({top:0,behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"}));u();})();</script>
 </body></html>
