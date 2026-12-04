@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An Apostolic Oneness Bible study series examining the biblical evidence concerning same-sex relationships.">
+  <meta name="theme-color" content="#171310">
+  <title>The Children Are Free | Apostolic Oneness Bible Study</title>
+  <style>
+    :root {
+      --bg: #171310;
+      --bg-soft: #211b17;
+      --panel: #282019;
+      --gold: #d5ad62;
+      --gold-light: #f0d79e;
+      --cream: #f3eadb;
+      --muted: #c4b7a5;
+      --line: rgba(213, 173, 98, .34);
+      --burgundy: #3a102d;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: Arial, Helvetica, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--cream);
+      font-family: var(--sans);
+      line-height: 1.7;
+    }
+    a { color: inherit; }
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(23, 19, 16, .96);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(12px);
+    }
+    .nav-wrap {
+      width: min(1180px, calc(100% - 40px));
+      min-height: 72px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .brand {
+      color: var(--gold-light);
+      font: 700 1.05rem var(--serif);
+      letter-spacing: .08em;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+    .nav-links a {
+      color: var(--muted);
+      font-size: .88rem;
+      text-decoration: none;
+      transition: color .2s ease;
+    }
+    .nav-links a:hover, .nav-links a:focus { color: var(--gold-light); }
+    .menu-toggle {
+      display: none;
+      border: 1px solid var(--line);
+      background: transparent;
+      color: var(--gold-light);
+      border-radius: 6px;
+      padding: 8px 12px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 440px;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      border-bottom: 1px solid var(--line);
+      background: #241b17;
+    }
+    .hero img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(15, 12, 11, .28), rgba(15, 12, 11, .08));
+    }
+    .hero-content { display: none; }
+    .hero-kicker {
+      color: var(--gold-light);
+      text-transform: uppercase;
+      letter-spacing: .22em;
+      font-size: .78rem;
+      font-weight: 700;
+      text-shadow: 0 2px 8px #000;
+    }
+    .hero h1 {
+      margin: 12px 0;
+      font: 700 clamp(2.5rem, 7vw, 5.8rem)/.98 var(--serif);
+      letter-spacing: .025em;
+      text-shadow: 0 3px 16px #000;
+    }
+    .hero p {
+      max-width: 760px;
+      margin: 18px auto 0;
+      color: #fff8ed;
+      font: italic clamp(1.05rem, 2.4vw, 1.65rem)/1.35 var(--serif);
+      text-shadow: 0 2px 10px #000;
+    }
+    .hero-credit {
+      margin-top: 28px;
+      color: var(--gold-light);
+      font-size: .9rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      text-shadow: 0 2px 8px #000;
+    }
+    .button-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+    }
+    .button {
+      display: inline-block;
+      padding: 11px 20px;
+      border: 1px solid var(--gold);
+      border-radius: 3px;
+      background: var(--burgundy);
+      color: #fff4df;
+      font-weight: 700;
+      text-decoration: none;
+      letter-spacing: .04em;
+      transition: background .2s ease, transform .2s ease;
+    }
+    .button:hover { background: #581b43; transform: translateY(-2px); }
+    .button.secondary { background: rgba(20, 16, 13, .78); }
+
+    main { width: min(1120px, calc(100% - 40px)); margin: auto; }
+    section { padding: 76px 0; }
+    .section-heading {
+      margin: 0 0 12px;
+      color: var(--gold-light);
+      font: 700 clamp(1.8rem, 4vw, 2.7rem)/1.15 var(--serif);
+      text-align: center;
+    }
+    .section-intro {
+      max-width: 780px;
+      margin: 0 auto 34px;
+      color: var(--muted);
+      text-align: center;
+    }
+    .gold-rule {
+      width: 76px;
+      height: 2px;
+      margin: 20px auto 24px;
+      background: var(--gold);
+    }
+    .intro-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(220px, .7fr);
+      gap: 42px;
+      align-items: center;
+    }
+    .intro-copy p { color: var(--muted); }
+    .intro-copy strong { color: var(--cream); }
+    .cover-frame {
+      max-width: 330px;
+      margin: auto;
+      padding: 9px;
+      border: 1px solid var(--gold);
+      background: #100d0b;
+      box-shadow: 0 18px 45px rgba(0,0,0,.42);
+    }
+    .cover-frame img { display: block; width: 100%; height: auto; }
+    .book-credit {
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: .82rem;
+      text-align: center;
+    }
+    .lesson-section { background: var(--bg-soft); }
+    .lesson-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .lesson-card {
+      padding: 25px;
+      border: 1px solid var(--line);
+      background: linear-gradient(145deg, #2a211b, #1d1814);
+    }
+    .lesson-number {
+      color: var(--gold);
+      font: 700 .8rem var(--sans);
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+    .lesson-card h3 {
+      margin: 8px 0 10px;
+      color: var(--gold-light);
+      font: 700 1.45rem/1.25 var(--serif);
+    }
+    .lesson-card p { margin: 0; color: var(--muted); }
+    .approach {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .approach article {
+      padding: 22px;
+      border-top: 2px solid var(--gold);
+      background: var(--panel);
+    }
+    .approach h3 {
+      margin: 0 0 8px;
+      color: var(--gold-light);
+      font: 700 1.2rem var(--serif);
+    }
+    .approach p { margin: 0; color: var(--muted); font-size: .94rem; }
+    .scripture-note {
+      padding: 30px;
+      border: 1px solid var(--line);
+      background: linear-gradient(120deg, #2b211a, #1b1512);
+      text-align: center;
+    }
+    .scripture-note p {
+      max-width: 800px;
+      margin: 0 auto;
+      color: var(--muted);
+    }
+    .scripture-note strong { color: var(--gold-light); }
+    footer {
+      padding: 30px 20px;
+      border-top: 1px solid var(--line);
+      background: #100d0b;
+      color: var(--muted);
+      text-align: center;
+      font-size: .86rem;
+    }
+    footer strong { color: var(--gold-light); }
+
+    @media (max-width: 760px) {
+      .nav-wrap { min-height: 64px; }
+      .menu-toggle { display: block; }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 64px;
+        left: 0;
+        right: 0;
+        padding: 18px 24px 22px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+        background: #171310;
+        border-bottom: 1px solid var(--line);
+      }
+      .nav-links.open { display: flex; }
+      .hero { min-height: 370px; }
+      .hero img { object-position: 54% center; }
+      .hero-content { padding: 54px 0; }
+      .intro-grid { grid-template-columns: 1fr; }
+      .cover-frame { max-width: 260px; }
+      .lesson-grid, .approach { grid-template-columns: 1fr; }
+      section { padding: 56px 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#home">THE CHILDREN ARE FREE</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav class="nav-links" id="primary-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About the Study</a>
+        <a href="#lessons">Four Lessons</a>
+        <a href="#approach">Study Approach</a>
+        <a href="#scripture">Scripture</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero" id="home">
+    <img src="assets/children-are-free-banner.png" alt="The Children Are Free Apostolic Oneness Bible study series banner">
+    <div class="hero-content" aria-hidden="true"></div>
+  </div>
+
+  <main>
+    <section id="about">
+      <div class="intro-grid">
+        <div class="intro-copy">
+          <h2 class="section-heading" style="text-align:left">A Careful Study of Scripture</h2>
+          <div class="gold-rule" style="margin-left:0"></div>
+          <p>This four-lesson series examines the biblical discussion surrounding same-sex relationships through an Apostolic Oneness lens. The study is based on <strong><em>The Children Are Free: Reexamining the Biblical Evidence on Same-Sex Relationships</em></strong> by Rev. Jeff Miner and John Tyler Connoley.</p>
+          <p>Rather than beginning with an assumed conclusion, the lessons consider the biblical passages, their historical and literary settings, and the ways traditional and affirming interpretations understand the evidence.</p>
+          <p>The King James Version is used as the primary Bible translation. Each lesson is designed for focused teaching, thoughtful discussion, and careful engagement with the text.</p>
+        </div>
+        <div>
+          <div class="cover-frame">
+            <img src="assets/children-are-free-cover.png" alt="Study cover for The Children Are Free, prepared by Bradley Hobbs">
+          </div>
+          <div class="book-credit">Study cover artwork. Based on the book by Rev. Jeff Miner and John Tyler Connoley.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lesson-section" id="lessons">
+      <h2 class="section-heading">The Four Lessons</h2>
+      <div class="gold-rule"></div>
+      <p class="section-intro">A four-part progression from understanding the discussion to examining the biblical texts and considering the conclusions.</p>
+      <div class="lesson-grid">
+        <article class="lesson-card">
+          <div class="lesson-number">Lesson One</div>
+          <h3>Understanding the Biblical Debate</h3>
+          <p>Why Christians interpret Scripture differently concerning same-sex relationships, and how to approach the discussion with biblical care.</p>
+        </article>
+        <article class="lesson-card">
+          <div class="lesson-number">Lesson Two</div>
+          <h3>Examining the Old Testament</h3>
+          <p>Creation, Genesis 19, Leviticus, and the historical and literary context surrounding these passages.</p>
+        </article>
+        <article class="lesson-card">
+          <div class="lesson-number">Lesson Three</div>
+          <h3>Examining the New Testament</h3>
+          <p>Romans 1, 1 Corinthians 6, 1 Timothy 1, and the interpretation of disputed biblical terminology.</p>
+        </article>
+        <article class="lesson-card">
+          <div class="lesson-number">Lesson Four</div>
+          <h3>Bringing the Biblical Evidence Together</h3>
+          <p>A careful comparison of traditional and affirming interpretations and their implications for Apostolic believers.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="approach">
+      <h2 class="section-heading">How We Approach the Study</h2>
+      <div class="gold-rule"></div>
+      <p class="section-intro">The goal is thoughtful biblical examination, not caricature or assumption.</p>
+      <div class="approach">
+        <article>
+          <h3>Scriptural Context</h3>
+          <p>Read each passage in its literary, historical, and immediate biblical context.</p>
+        </article>
+        <article>
+          <h3>Both Interpretations</h3>
+          <p>Represent traditional and affirming arguments accurately and respectfully.</p>
+        </article>
+        <article>
+          <h3>Apostolic Reflection</h3>
+          <p>Consider the questions through the beliefs, language, and commitments of Apostolic Oneness faith.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="scripture">
+      <div class="scripture-note">
+        <h2 class="section-heading">The King James Version</h2>
+        <div class="gold-rule"></div>
+        <p><strong>Scripture is central to this study.</strong> Biblical passages will be presented from the King James Version, with attention to wording, context, translation, and interpretation.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div><strong>THE CHILDREN ARE FREE</strong></div>
+    <div>An Apostolic Oneness Bible Study Series</div>
+    <div>Based on the book by Rev. Jeff Miner and John Tyler Connoley</div>
+    <div>Prepared by Bradley Hobbs</div>
+  </footer>
+
+  <script>
+    const menuButton = document.querySelector(".menu-toggle");
+    const navigation = document.querySelector(".nav-links");
+
+    menuButton.addEventListener("click", () => {
+      const isOpen = navigation.classList.toggle("open");
+      menuButton.setAttribute("aria-expanded", String(isOpen));
+    });
+
+    navigation.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        navigation.classList.remove("open");
+        menuButton.setAttribute("aria-expanded", "false");
+      });
+    });
+  </script>
+</body>
+</html>
